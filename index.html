@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Layout</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:white;
+}
+
+.container{
+    display:grid;
+    grid-template-rows:300px auto;
+}
+
+.image{
+    background:black;
+}
+
+.letters{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:8px;
+    padding:20px;
+}
+
+.box{
+    background:red;
+    color:white;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="image"></div>
+
+    <div class="letters">
+        <div class="box">A</div>
+        <div class="box">L</div>
+        <div class="box">Y</div>
+        <div class="box">A</div>
+        <div class="box">A</div>
+        <div class="box">N</div>
+    </div>
+
+</div>
+
+</body>
+</html>
